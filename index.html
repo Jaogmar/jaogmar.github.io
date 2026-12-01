@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>João Gabriel | Software Engineer</title>
+  <meta name="description" id="meta-description" content="Portfólio de João Gabriel, Software Engineer full stack em Joinville/SC: integração de sistemas, automação de processos, APIs e aplicações multiplataforma para empresas." />
+  <meta name="theme-color" content="#0b0b0f" />
+  <meta property="og:title" content="João Gabriel | Software Engineer" />
+  <meta property="og:description" id="og-description" content="Integração de sistemas, automação de processos e modernização de legados para empresas." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">joaogabriel<span>.</span></a>
+      <nav class="nav" id="nav" aria-label="Principal" data-i18n-attr="aria-label:navLabel">
+        <a href="#projetos" data-i18n="navProjects">Projetos</a>
+        <a href="#experiencia" data-i18n="navExperience">Experiência</a>
+        <a href="#stack" data-i18n="navStack">Stack</a>
+        <a href="#sobre" data-i18n="navAbout">Sobre</a>
+        <a href="#contato" class="btn btn--sm btn--primary nav__cta" data-i18n="navCta">Fale comigo</a>
+      </nav>
+      <div class="header__actions">
+        <button class="lang-toggle" id="lang-toggle" type="button" lang="en" aria-label="Switch to English">EN</button>
+        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu" data-i18n-attr="aria-label:menuOpen">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero__title reveal" data-i18n-html="heroTitle">Software Engineer em <span class="grad">integrações, automação e IA aplicada</span>.</h1>
+        <p class="hero__lead reveal" data-i18n="heroLead">Sou João Gabriel, de Joinville/SC. Atuo em todo o ciclo, da arquitetura ao deploy, em APIs, integrações corporativas e aplicações multiplataforma, com diferentes linguagens e stacks.</p>
+        <div class="hero__ctas reveal">
+          <a href="#projetos" class="btn btn--primary" data-i18n="heroProjects">Ver projetos</a>
+          <a href="https://www.linkedin.com/in/joao-gabriel-ma/" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn ↗</a>
+        </div>
+
+        <div class="companies reveal">
+          <p class="companies__label"><span data-i18n="companiesLabel">Empresas onde atuei</span><span class="mono">(2021–2026©)</span></p>
+          <ul class="companies__list" id="companies"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="section" id="especialidades">
+      <div class="container">
+        <p class="eyebrow" data-i18n="servicesEyebrow">O que faço</p>
+        <h2 class="section__title"><span data-i18n="servicesTitle">Especialidades</span><span class="count" id="services-count"></span></h2>
+        <div class="services" id="services"></div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title"><span data-i18n="projectsTitle">Projetos</span><span class="accent">.</span></h2>
+          <p class="section__sub" data-i18n-html="projectsSub">Integrações, automação e modernização de sistemas.<br />Problemas reais em produção.<br />Soluções que ajudei a construir.</p>
+        </div>
+        <div class="projects" id="projects"></div>
+        <noscript><p class="muted" data-i18n="noscript">Ative o JavaScript para ver os projetos.</p></noscript>
+      </div>
+    </section>
+
+    <!-- EXPERIÊNCIA -->
+    <section class="section" id="experiencia">
+      <div class="container">
+        <p class="eyebrow" data-i18n="experienceEyebrow">Trajetória</p>
+        <h2 class="section__title"><span data-i18n="experienceTitle">Experiência</span><span class="accent">.</span></h2>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <div class="container">
+        <p class="eyebrow" data-i18n="stackEyebrow">Ferramentas</p>
+        <h2 class="section__title"><span data-i18n="stackTitle">Do banco de dados à interface</span><span class="accent">.</span></h2>
+        <div class="stack" id="stack-groups"></div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container about">
+        <div class="about__media reveal">
+          <div class="avatar" id="avatar" aria-hidden="true">JG</div>
+        </div>
+        <div class="about__body">
+          <p class="eyebrow" data-i18n="aboutEyebrow">Quem sou</p>
+          <h2 class="section__title section__title--sm">João Gabriel</h2>
+          <p class="about__role mono" data-i18n-html="aboutRole">Software Engineer · Full Stack, Integrações &amp; Automação</p>
+          <p data-i18n="aboutP1">Engenheiro de Software full stack, com experiência em C#, Python, Java e JavaScript, especializado em integração de sistemas, automação de processos e modernização de aplicações legadas para empresas. Atuo em todo o ciclo, da arquitetura ao deploy, abrangendo APIs, processamento assíncrono, aplicações multiplataforma e CI/CD.</p>
+          <p data-i18n="aboutP2">Também tenho experiência sólida em front-end (Avalonia UI no desktop e Vue.js/Quasar com Electron), aplicando componentização, gerenciamento de estado, consumo de APIs REST e design responsivo.</p>
+          <ul class="edu" id="education"></ul>
+          <div class="about__links">
+            <a href="https://www.linkedin.com/in/joao-gabriel-ma/" target="_blank" rel="noopener" class="link">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section contact" id="contato">
+      <div class="container">
+        <div class="contact__card reveal">
+          <p class="eyebrow" data-i18n="contactEyebrow">Contato</p>
+          <h2 class="section__title"><span data-i18n="contactTitle">Tem uma vaga ou projeto em mente? Vamos conversar</span><span class="accent">.</span></h2>
+          <p class="section__sub" data-i18n="contactSub">Conte o que você precisa e respondo o quanto antes.</p>
+          <div class="hero__ctas">
+            <a href="https://www.linkedin.com/in/joao-gabriel-ma/" target="_blank" rel="noopener" class="btn btn--primary" data-i18n="contactLinkedin">Chamar no LinkedIn ↗</a>
+            <a href="#" class="btn btn--ghost" id="email-btn" data-i18n="contactEmail">Enviar e-mail</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#inicio" class="logo">joaogabriel<span>.</span></a>
+        <p class="muted" data-i18n="footerTagline">Software Engineer · Joinville, SC</p>
+      </div>
+      <div>
+        <p class="footer__title" data-i18n="footerNav">Navegação</p>
+        <a href="#projetos" data-i18n="navProjects">Projetos</a>
+        <a href="#experiencia" data-i18n="navExperience">Experiência</a>
+        <a href="#stack" data-i18n="navStack">Stack</a>
+        <a href="#sobre" data-i18n="navAbout">Sobre</a>
+      </div>
+      <div>
+        <p class="footer__title" data-i18n="footerSocial">Redes</p>
+        <a href="https://www.linkedin.com/in/joao-gabriel-ma/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" id="email-link" data-i18n="footerEmail">E-mail</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> João Gabriel</span>
+      <a href="#inicio" data-i18n="backToTop">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
